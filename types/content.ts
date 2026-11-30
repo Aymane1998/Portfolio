@@ -4,6 +4,7 @@ export type Profile = {
   title: string;
   tagline: string;
   location: string;
+  summary: string;
   email: string;
   links: {
     github: string;
