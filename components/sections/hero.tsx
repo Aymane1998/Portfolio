@@ -1,5 +1,6 @@
 import { profile } from "@/content/profile";
 import { Button } from "@/components/ui/button";
+import { TerminalCard } from "./terminal-card";
 
 export function Hero() {
   const {
@@ -65,8 +66,10 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Colonne terminal — TerminalCard à l'étape suivante */}
-      <div className="min-w-0 flex-[1_1_380px]" />
+      {/* Colonne terminal */}
+      <div className="min-w-0 flex-[1_1_380px]">
+        <TerminalCard />
+      </div>
     </section>
   );
 }

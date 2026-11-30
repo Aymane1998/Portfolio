@@ -11,6 +11,7 @@ export type Profile = {
     linkedIn: string;
     cv: string;
   };
+  languages: string[];
   availability: {
     openToWork: boolean;
     label: string;

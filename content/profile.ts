@@ -14,6 +14,7 @@ export const profile = {
     linkedIn: "https://www.linkedin.com/in/aymane-el-arache-976941163/",
     cv: "/assets/CV_Aymane_El_Arache.pdf",
   },
+  languages: ["Français", "Anglais", "Arabe", "Turc"],
   availability: {
     openToWork: true,
     label: "Disponible immédiatement",

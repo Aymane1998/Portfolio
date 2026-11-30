@@ -1,7 +1,6 @@
 @import "tailwindcss";
 
 @theme {
-  /* Couleurs — maquette "Terminal noir" */
   --color-bg: #0b0d10;
   --color-surface: #0f1216;
   --color-surface-hover: #12161b;
@@ -13,8 +12,9 @@
   --color-fg-faint: #6b7684;
   --color-accent: #5eead4;
   --color-tag: #141a20;
+  --color-syntax-key: #93c5fd; 
+  --color-syntax-string: #fcd34d;
 
-  /* Polices — branchées sur next/font via des variables CSS */
   --font-sans: var(--font-inter);
   --font-display: var(--font-space-grotesk);
   --font-mono: var(--font-jetbrains);
@@ -27,6 +27,12 @@
   @keyframes pulse-ring {
     0%   { box-shadow: 0 0 0 0 rgb(94 234 212 / 0.5); }
     100% { box-shadow: 0 0 0 10px rgb(94 234 212 / 0); }
+  }
+  --animate-type: type 1.6s steps(17) 0.8s both;
+
+  @keyframes type {
+    from { width: 0; }
+    to   { width: 17ch; }
   }
 }
 
