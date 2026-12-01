@@ -1,4 +1,3 @@
-// content/experience.ts
 import type { Experience } from "@/types/content";
 
 export const experiences = [
