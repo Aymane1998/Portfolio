@@ -1,7 +1,7 @@
 type SectionTitleProps = {
   index: string;
-  title: string;
-  label: React.ReactNode;
+  title: React.ReactNode | string;
+  label: string;
 };
 
 export function SectionTitle({ index, title, label }: SectionTitleProps) {

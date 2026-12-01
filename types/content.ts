@@ -4,6 +4,7 @@ export type Profile = {
   title: string;
   tagline: string;
   location: string;
+  about: string;
   summary: string;
   email: string;
   links: {
@@ -50,3 +51,8 @@ export type Project = {
 };
 
 export type ProjectStatus = "completed" | "in-progress" | "planned";
+
+export type SkillGroup = {
+  label: string;
+  items: string[];
+};
