@@ -15,16 +15,17 @@ export function Hero() {
   } = profile;
 
   return (
-    <section className="flex flex-wrap items-center gap-14 py-20 md:py-28">
+    <section className="flex flex-wrap items-center gap-14 py-12 md:py-28">
       {/* Colonne texte */}
       <div className="flex min-w-0 flex-[999_1_520px] flex-col gap-6">
         {availability.openToWork && (
           <p className="inline-flex items-center gap-2.5 self-start rounded-full border border-accent/25 bg-accent/5 px-3.5 py-1.5 font-mono text-[13px] text-accent">
             <span
-              className="size-2 rounded-full bg-accent animate-pulse-ring"
+              className="size-2 shrink-0 rounded-full bg-accent animate-pulse-ring"
               aria-hidden="true"
             />
-            {availability.label} · {location}
+            {availability.label}
+            <span className="hidden sm:inline"> · {location}</span>
           </p>
         )}
 
@@ -40,7 +41,7 @@ export function Hero() {
 
         <p className="max-w-xl text-lg text-fg-muted">{summary}</p>
 
-        <div className="flex flex-wrap gap-3.5 pt-2">
+        <div className="flex flex-wrap justify-center gap-3.5 pt-2 sm:justify-start">
           <Button variant="primary" href="#projects">
             Voir mes projets
           </Button>

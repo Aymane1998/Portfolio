@@ -40,6 +40,7 @@ export type Bullet = {
 export type Project = {
   name: string;
   description: string;
+  slug: string;
   stack: string[];
   link: {
     repo?: string;

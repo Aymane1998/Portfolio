@@ -37,7 +37,7 @@
 }
 
 @layer base {
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
   body {
     @apply bg-bg text-fg font-sans antialiased;
     background-image: radial-gradient(rgb(255 255 255 / 0.045) 1px, transparent 1px);
