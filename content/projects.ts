@@ -17,7 +17,7 @@ export const projects = [
       "RAG",
     ],
     image: "/assets/career-copilot.png",
-    link: { repo: "career-copilot" }, // TODO : retirer si le repo est encore vide
+    link: { repo: "career-copilot" },
     featured: true,
     status: "in-progress",
   },
@@ -26,7 +26,7 @@ export const projects = [
     name: "Sparrow Lite",
     description: "TODO : une phrase sur ce que fait l'app.",
     stack: ["React 19", "TypeScript"],
-    link: { repo: "sparrow-lite" }, // TODO : nom exact du repo
+    link: { repo: "sparrow-lite" },
     image: "/assets/sparrow-lite.png",
     featured: false,
     status: "in-progress",
@@ -49,7 +49,7 @@ export const projects = [
     stack: ["NestJS", "Prisma", "PostgreSQL"],
     link: { repo: "barber-app" },
     featured: false,
-    status: "in-progress", // TODO : "completed" s'il est terminé
+    status: "in-progress",
   },
   {
     slug: "job-tracker",

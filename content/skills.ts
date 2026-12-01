@@ -1,4 +1,3 @@
-// content/skills.ts
 import type { SkillGroup } from "@/types/content";
 
 export const skills = [

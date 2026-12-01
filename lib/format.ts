@@ -1,11 +1,8 @@
-// lib/format.ts
-
 const monthFormatter = new Intl.DateTimeFormat("fr-FR", {
   month: "short",
   year: "numeric",
 });
 
-/** "2023-02" → "Févr 2023" */
 export function formatMonth(value: string): string {
   const [year, month] = value.split("-").map(Number);
   const date = new Date(year, month - 1); // heure locale → pas de décalage de fuseau
